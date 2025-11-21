@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=DBUtilities
+comment1.params=
+comment1.target=DBUtilities()
+comment2.params=
+comment2.target=void\ DisconnectFromDB()
+comment2.text=\ to\ disconnect\ the\ database\ connection\ when\ done\ \ \r\ninteracting\ with\ the\ database
+comment3.params=sql_stmt
+comment3.target=java.sql.ResultSet\ ReadRecords(java.lang.String)
+comment4.params=sql_stmt
+comment4.target=void\ ExecuteSQLStatement(java.lang.String)
+numComments=5
